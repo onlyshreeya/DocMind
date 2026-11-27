@@ -1,0 +1,18 @@
+# Runtime dependencies verified with Python 3.12 on the project environment.
+agno==3.2.1
+chromadb==1.5.9
+fastapi==0.165.0
+numpy==2.3.5
+ollama==0.6.3
+paddleocr==3.7.0
+paddlepaddle==3.2.0
+pillow==13.0.0
+pydantic-settings==2.16.3
+pymupdf==2.1
+PyYAML==6.0.2
+python-docx==1.2.0
+python-dotenv==1.2.4
+python-multipart==0.0.34
+sentence-transformers==6.3.0
+unstructured==0.27.37
+uvicorn[standard]==0.54.0
