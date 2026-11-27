@@ -48,9 +48,50 @@ pnpm-debug.log*
 Thumbs.db
 .idea/
 .vscode/
+# Environment and secrets
+.env
+.env.*
+!.env.example
 
-# Uploaded user documents
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+dist/
+
+# Runtime storage
+storage/chroma/
+storage/uploads/
+storage/processed/
+storage/logs/
+backend/uploads/
+
+# Local databases and generated files
+*.sqlite
+*.db
+*.log
+
+# Test documents and images
+*Test*.docx
+*test*.png
+
+# Uploaded documents
 backend/uploads/
 backend/processed/
 storage/uploads/
 storage/processed/
+
+# Runtime databases
+storage/chroma/
+storage/knowledge_graph/
+storage/conversation_memory/
+
+# User-generated files
+*.pdf
+*.docx
+*.xlsx
+*.pptx
